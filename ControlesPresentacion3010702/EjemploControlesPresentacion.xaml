@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ControlesPresentacion3010702.EjemploControlesPresentacion"
+             Title="EjemploControlesPresentacion">
+    <ScrollView>
+        <StackLayout Padding="10" Spacing="15">
+
+            <!-- BoxView de fondo -->
+            <BoxView BackgroundColor="Black"
+                     HeightRequest="200"/>
+
+            <!-- Label -->
+            <Label Text="XAMARIN"
+                   TextColor="Black"
+                   FontAttributes="Bold"
+                   FontSize="Large"
+                   HorizontalTextAlignment="Center"/>
+
+            <!-- Ellipse -->
+            <Ellipse Fill="DarkRed"
+                     Stroke="DarkGreen"
+                     StrokeThickness="10"
+                     HeightRequest="200"
+                     WidthRequest="200"
+                     HorizontalOptions="Center"/>
+
+            <!-- Line -->
+            <Line Stroke="Black"
+                  X1="0" Y1="0"
+                  X2="100" Y2="50"
+                  StrokeThickness="10"/>
+
+            <!-- Rectangle con esquinas redondeadas -->
+            <Rectangle Fill="DarkRed"
+                       Stroke="Black"
+                       StrokeThickness="6"
+                       HeightRequest="150"
+                       WidthRequest="150"
+                       HorizontalOptions="End"
+                       RadiusX="10"
+                       RadiusY="10"/>
+
+            <!-- Polygon (triángulo azul) -->
+            <Polygon Fill="LightBlue"
+                     Points="40,10 78,80 10,50"
+                     Stroke="DarkBlue"
+                     StrokeThickness="5"/>
+
+            <!-- Polygon (triángulo amarillo con línea punteada) -->
+            <Polygon Fill="Yellow"
+                     Points="40,10 80,80 10,50"
+                     Stroke="Green"
+                     StrokeThickness="5"
+                     StrokeDashArray="1,1"
+                     StrokeDashOffset="1"/>
+
+            <!-- Polyline tipo "electrocardiograma" -->
+            <Polyline Points="0,0 18,30 15,0 18,68 23,10 35,18 40,0 43,60 100,100"
+                      Stroke="Red"
+                      StrokeThickness="3"/>
+
+            <!-- Polyline (figura tipo estrella/rombo) -->
+            <Polyline Points="40,10 104,96 130,100 0,192 90,192 50,182 158,100 149,40"
+                      Fill="Blue"
+                      Stroke="Red"
+                      StrokeThickness="3"/>
+
+            <!-- Path (patrón tipo tablero de ajedrez) -->
+            <Path Aspect="Uniform"
+                  HorizontalOptions="Center"
+                  Stroke="Black"
+                  Data="M0,0 L20,0 20,20 0,20 Z M20,20 L40,20 40,40 20,40 Z M40,0 L60,0 60,20 40,20 Z M0,40 L20,40 20,60 0,60 Z"/>
+
+            <!-- Border con esquinas redondeadas y Label dentro -->
+            <Border Stroke="#C0C0C3"
+                    StrokeThickness="4"
+                    Background="#C0C0C0"
+                    Padding="10,0"
+                    HorizontalOptions="Center">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="40,0,40,0"/>
+                </Border.StrokeShape>
+                <Label Text="Welcome to .NET MAUI!"
+                       HorizontalOptions="Center"
+                       VerticalOptions="Center"
+                       TextColor="White"/>
+            </Border>
+
+            <!-- Frame con imagen -->
+            <Frame Margin="0"
+                   BackgroundColor="Azure"
+                   Padding="10">
+                <Image Source="dotnet_bot.svg"/>
+            </Frame>
+
+            <!-- WebView -->
+            <WebView HeightRequest="500"
+                     Source="https://www.google.com/"/>
+
+        </StackLayout>
+    </ScrollView>
+</ContentPage>
